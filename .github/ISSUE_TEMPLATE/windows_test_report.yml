@@ -25,7 +25,7 @@ body:
         - label: The game starts from the Start menu
         - label: The gold-tank icon shows in the Start menu and the taskbar
         - label: I could play a round
-        - label: My score was still there after closing and reopening the game
+        - label: My score was saved - after I lost all lives, won, or chose QUIT AND EXIT, then reopened the game, my score was on the leaderboard
         - label: Uninstalling (Settings → Apps) removed the game and its Start menu entry
         - label: A game controller worked (leave unticked if you didn't try one)
   - type: textarea
