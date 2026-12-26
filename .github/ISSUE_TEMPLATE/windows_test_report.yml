@@ -1,0 +1,34 @@
+name: Windows test report
+description: Tried a new Windows release? Tell us whether it works.
+labels: [windows-test]
+body:
+  - type: input
+    id: version
+    attributes:
+      label: Game version tested
+      description: e.g. v4.13.0
+    validations:
+      required: true
+  - type: input
+    id: windows
+    attributes:
+      label: Windows version
+      description: e.g. Windows 11 23H2 (Settings → System → About)
+    validations:
+      required: true
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Checklist - tick what worked
+      options:
+        - label: The installer ran (after "More info → Run anyway", if Windows asked)
+        - label: The game starts from the Start menu
+        - label: The gold-tank icon shows in the Start menu and the taskbar
+        - label: I could play a round
+        - label: My score was still there after closing and reopening the game
+        - label: Uninstalling (Settings → Apps) removed the game and its Start menu entry
+        - label: A game controller worked (leave unticked if you didn't try one)
+  - type: textarea
+    id: notes
+    attributes:
+      label: Anything that didn't work, or other notes
