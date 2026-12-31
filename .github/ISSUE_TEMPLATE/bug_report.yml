@@ -6,7 +6,7 @@ body:
     id: version
     attributes:
       label: Game version
-      description: Shown in the window's title bar, e.g. v4.13.0.
+      description: "Desktop: shown in the window's title bar, e.g. v4.15.1. Browser: shown in the bottom-right corner, e.g. v5.0.0."
     validations:
       required: true
   - type: dropdown
@@ -17,6 +17,7 @@ body:
         - Windows 11
         - Windows 10
         - Linux (installed with apt)
+        - Web browser (play.jpgrms.com)
         - Other
     validations:
       required: true
@@ -24,7 +25,7 @@ body:
     id: os_detail
     attributes:
       label: Operating system details
-      description: e.g. "Windows 11 23H2" or "Ubuntu 24.04". Optional.
+      description: e.g. "Windows 11 23H2", "Ubuntu 24.04", or for the browser version the device and browser, e.g. "Android 15, Chrome" or "iPhone, Safari". Optional.
   - type: textarea
     id: what
     attributes:
@@ -45,4 +46,5 @@ body:
       options:
         - Keyboard
         - Game controller
-        - Both
+        - Touch screen
+        - More than one of these
