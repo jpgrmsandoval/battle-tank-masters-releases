@@ -1,12 +1,34 @@
 # Battle Tank Masters: Defender of the Elements
 
 A top-down tank battle game: defend your base, destroy enemy tanks,
-collect perks, and clear 5 stages to win. Keyboard or game controller.
+collect perks, and clear 5 stages to win. Keyboard, game controller,
+or touch screen.
 
 This page is the game's public home: downloads, install steps, and bug
 reports. (The source code is not public.)
 
-## Install
+## Play in your browser
+
+**<https://play.jpgrms.com/battle-tank-masters/>**
+
+No download needed. It plays in the browser on computers, tablets and
+phones (hold phones sideways), with the keyboard, a game controller or
+touch controls. Your scores and key bindings are saved in that browser
+on that device.
+
+- **Install it as an app (optional):** in Chrome or Edge, use the
+  install button in the address bar or the browser menu; on Android,
+  menu → **Install app** or **Add to Home screen**; on iPhone/iPad,
+  **Share → Add to Home Screen**. Once installed it also plays offline,
+  and it updates itself.
+- **iPhone/iPad:** Safari deletes a website's saved data after 7 days
+  without a visit. To keep your scores, add the game to your Home
+  Screen.
+
+The browser version has its own version numbers (5.x, shown in the
+bottom-right corner); the Windows and Linux downloads below are 4.x.
+
+## Install on Windows or Linux
 
 ### Windows 10 / 11
 1. Open the [latest release](https://github.com/jpgrmsandoval/battle-tank-masters-releases/releases/latest)
