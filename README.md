@@ -25,12 +25,14 @@ on that device.
   without a visit. To keep your scores, add the game to your Home
   Screen.
 
-The browser version has its own version numbers (5.x, shown in the
-bottom-right corner); the Windows and Linux downloads below are 4.x.
+The browser version and the Windows and Linux downloads below are the
+same game with the same version number (shown in the bottom-right
+corner). Other systems - 32-bit computers, RISC-V, BSD, ChromeOS, macOS -
+play in the browser.
 
 ## Install on Windows or Linux
 
-### Windows 10 / 11
+### Windows 10 / 11 (64-bit PC or ARM PC)
 1. Open the [latest release](https://github.com/jpgrmsandoval/battle-tank-masters-releases/releases/latest)
    and download `BattleTankMasters-Setup-<version>.exe`.
 2. Run it. It installs for your Windows account only, so no administrator
@@ -38,12 +40,15 @@ bottom-right corner); the Windows and Linux downloads below are 4.x.
 3. If Windows shows **"Windows protected your PC"**, click **More info**,
    then **Run anyway**. (The installer isn't code-signed yet.)
 
+One installer covers both kinds of PC and installs the right program for
+yours.
+
 Start the game from the Start menu. To update, install a newer release
 over it. To remove it, use **Settings → Apps**. Your scores and key
 bindings are kept in `%APPDATA%\Battle Tank Masters`, and upgrading or
 uninstalling never touches them.
 
-### Linux (Ubuntu 22.04+ / Debian 12+ and distributions based on them)
+### Linux (Ubuntu 22.04+ / Debian 12+ and distributions based on them; 64-bit PC or 64-bit ARM)
 Follow the one-time setup at <https://jpgrmsandoval.github.io/apt>, then:
 ```bash
 sudo apt install battle-tank-masters
@@ -58,11 +63,12 @@ are both welcome here.
 
 ## License
 
-Copyright (c) 2026 jpgrms. All rights reserved.
+Copyright (c) 2026-2027 jpgrms. All rights reserved.
 
 THIS SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS
 OR IMPLIED. IN NO EVENT SHALL THE AUTHOR BE LIABLE FOR ANY CLAIM, DAMAGES
 OR OTHER LIABILITY ARISING FROM ITS USE.
 
-The Windows version includes third-party software under its own
-licenses; see `THIRD-PARTY-NOTICES.txt` in the installation folder.
+The Windows and Linux versions include third-party software under its
+own licenses; see `THIRD-PARTY-NOTICES.txt` in the installation folder
+(Windows) or in `/usr/share/doc/battle-tank-masters/` (Linux).
