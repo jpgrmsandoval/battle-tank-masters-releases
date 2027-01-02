@@ -17,6 +17,10 @@ body:
         - Windows 11
         - Windows 10
         - Linux (installed with apt)
+        - Linux (installed with dnf or zypper)
+        - Linux (Flatpak)
+        - Linux (AppImage)
+        - Linux (AUR)
         - Web browser (play.jpgrms.com)
         - Other
     validations:

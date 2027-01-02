@@ -48,12 +48,31 @@ over it. To remove it, use **Settings → Apps**. Your scores and key
 bindings are kept in `%APPDATA%\Battle Tank Masters`, and upgrading or
 uninstalling never touches them.
 
-### Linux (Ubuntu 22.04+ / Debian 12+ and distributions based on them; 64-bit PC or 64-bit ARM)
-Follow the one-time setup at <https://jpgrmsandoval.github.io/apt>, then:
+### Linux (64-bit PC or 64-bit ARM)
+Do the one-time setup for your system at <https://packages.jpgrms.com>,
+then install the game with your system's own tool:
 ```bash
-sudo apt install battle-tank-masters
+sudo apt install battle-tank-masters      # Ubuntu 22.04+ / Debian 12+
+sudo dnf install battle-tank-masters      # Fedora
+sudo zypper install battle-tank-masters   # openSUSE
 ```
-Updates come with your normal `sudo apt update && sudo apt upgrade`.
+or, on any Linux with Flatpak:
+```bash
+flatpak install https://packages.jpgrms.com/flatpak/com.jpgrms.BattleTankMasters.flatpakref
+```
+Updates come with your normal system updates. Your scores and key
+bindings are kept in `~/.local/share/battle-tank-masters/` (Flatpak:
+`~/.var/app/com.jpgrms.BattleTankMasters/data/battle-tank-masters/`).
+
+### Linux without installing (AppImage)
+1. From the [latest release](https://github.com/jpgrmsandoval/battle-tank-masters-releases/releases/latest), download
+   `BattleTankMasters-<version>-x86_64.AppImage` (64-bit PC) or
+   `BattleTankMasters-<version>-aarch64.AppImage` (ARM).
+2. Allow it to run as a program (the file's **Properties**, or
+   `chmod +x BattleTankMasters-*.AppImage`), then open it.
+
+AppImageUpdate or Gear Lever can update it in place. It uses your
+computer's own fonts: install Liberation Mono for the intended look.
 
 ## Report a bug
 
@@ -71,4 +90,4 @@ OR OTHER LIABILITY ARISING FROM ITS USE.
 
 The Windows and Linux versions include third-party software under its
 own licenses; see `THIRD-PARTY-NOTICES.txt` in the installation folder
-(Windows) or in `/usr/share/doc/battle-tank-masters/` (Linux).
+(Windows) or installed with the game's documentation or licenses (Linux).
